@@ -1,0 +1,1 @@
+{"name": "Stabil", "short_name": "Stabil", "lang": "de", "id": "./", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#1b1c1e", "theme_color": "#1b1c1e", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
